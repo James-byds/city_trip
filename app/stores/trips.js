@@ -1,6 +1,7 @@
 import { defineStore } from "pinia";
 
 const apiURL = "https://ingrwf12.cepegra-frontend.xyz/cockpit1/api/content/items/citytrips";
+const apiURLSolodata = "https://ingrwf12.cepegra-frontend.xyz/cockpit1/api/content/item/citytrips";
 
 export const useTripStore = defineStore("tripStore", {
   state: () => ({
@@ -19,5 +20,13 @@ export const useTripStore = defineStore("tripStore", {
     addTrip(trip) {
       this.trips.push(trip);
     },
+    async fetchTrips() {
+      const {data} = await useFetch(apiURL);
+      this.trips = data.value;
+  },
+  async getTripById(id) {
+    const {data} = await useFetch(`${apiURLSolodata}/${id}`);
+    return data.value;
+  },
   },
 });

@@ -6,6 +6,7 @@
         <ul class="flex space-x-4">
           <li><NuxtLink to="/" class="hover:underline">Home</NuxtLink></li>
           <li><NuxtLink to="/about" class="hover:underline">About</NuxtLink></li>
+          <li><NuxtLink to="/trips" class="hover:underline">Trips</NuxtLink></li>
         </ul>
       </nav>
     </header>
