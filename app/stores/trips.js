@@ -15,6 +15,10 @@ export const useTripStore = defineStore("tripStore", {
   }),
   getters: {
     getTrips: (state) => state.trips,
+    getCountries: (state) => {
+      const countries = state.trips.map(trip => trip.country);
+      return [...new Set(countries)]; // Renvoie une liste unique de pays
+    }
   },
   actions: {
     addTrip(trip) {

@@ -3,21 +3,28 @@ import { useTripStore } from '@/stores/trips'
 const tripStore = useTripStore()
 
 const trips = tripStore.getTrips
+
 const selectedCountry = ref('')
+const countries = tripStore.getCountries
+
+const filteredTrips = computed(() => {
+  if (!selectedCountry.value) {
+    return trips;
+  }
+  return trips.filter(trip => trip.country == selectedCountry.value);
+});
 </script>
 
 <template>
   <div>
     <h1>All trips</h1>
   </div>
-  <select v-model.lazy="selectedCountry">
+  <select v-model.lazy="selectedCountry" class="mb-4 p-2 border border-gray-300 rounded">
     <option value="" selected>All Countries</option>
-    <option value="France">France</option>
-    <option value="Italy">Italy</option>
-    <option value="Spain">Spain</option>
+    <option v-for="country in countries" :key="country" :value="country">{{ country }}</option>
   </select>
   <ul class="flex flex-wrap gap-2 align-center justify-center">
-    <li v-for="trip in trips" 
+    <li v-for="trip in filteredTrips" 
     :key="trip.id" class="card">
       <div class="card__title">
         <span class="card__title__data">{{ trip.name }}</span>
