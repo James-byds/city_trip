@@ -3,6 +3,7 @@ import { useTripStore } from '@/stores/trips'
 const tripStore = useTripStore()
 
 const trips = tripStore.getTrips
+const selectedCountry = ref('')
 </script>
 
 <template>

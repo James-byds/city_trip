@@ -24,9 +24,10 @@ export const useTripStore = defineStore("tripStore", {
       const {data} = await useFetch(apiURL);
       this.trips = data.value;
   },
-  async getTripById(id) {
-    const {data} = await useFetch(`${apiURLSolodata}/${id}`);
-    return data.value;
+  getTripById(id) {
+    /*const {data} = await useFetch(`${apiURLSolodata}/${id}`);
+    return data.value;*/
+    return this.trips.find(trip => trip._id === id);
   },
   },
 });
