@@ -1,75 +1,39 @@
-# Nuxt Minimal Starter
+# city_trip
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+## Projet Nuxt Minimaliste
 
-## Setup
+city_trip est une application web basée sur Nuxt.js, conçue comme un starter minimaliste pour démarrer rapidement des projets Nuxt avec un setup simple.
 
-Make sure to install dependencies:
+## Fonctionnalités principales
 
-```bash
-# npm
-npm install
+- Structure basique pour lancer une app Nuxt
+- Configuration prête pour le développement et la production
+- Support pour TypeScript, JavaScript, CSS, et Vue
 
-# pnpm
-pnpm install
+## Installation
 
-# yarn
-yarn install
+Avant de commencer, installez les dépendances avec la commande adaptée à votre gestionnaire de paquets préféré :
 
-# bun
-bun install
-```
+> npm install || pnpm install || yarn install || bun install
 
-## Development Server
 
-Start the development server on `http://localhost:3000`:
+## Lancer le serveur de développement
 
-```bash
-# npm
-npm run dev
+Pour démarrer le serveur local et travailler en mode développement :
 
-# pnpm
-pnpm dev
+> npm run dev || pnpm dev || yarn dev || bun run dev
 
-# yarn
-yarn dev
+Accéder à l’application ensuite via : [http://localhost:3000](http://localhost:3000)
 
-# bun
-bun run dev
-```
+## Build et prévisualisation pour la production
 
-## Production
+Pour construire l’application en production et la prévisualiser localement, utilisez :
 
-Build the application for production:
+> npm run build
+> npm run preview
 
-```bash
-# npm
-npm run build
+*ou autre selon votre gestionaire (yarn pnpm etc)*
 
-# pnpm
-pnpm build
+## Contribution
 
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+N’hésitez pas à contribuer via issues ou pull requests pour améliorer ce starter Nuxt.
